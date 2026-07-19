@@ -1,0 +1,4 @@
+This is a file created to perform operations.
+The goal is to store the line by line content in an array 
+Just basic practice.
+[2, 4, 5, 6, 7, 8, 'A', (2, 3)][2, 4, 5, 6, 7, 8, 'A', (2, 3)][2, 4, 5, 6, 7, 8, 'A', (2, 3)][2, 4, 5, 6, 7, 8, 'A', (2, 3)][2, 4, 5, 6, 7, 8, 'A', (2, 3)][2, 4, 5, 6, 7, 8, 'A', (2, 3)][2, 4, 5, 6, 7, 8, 'A', (2, 3)][2, 4, 5, 6, 7, 8, 'A', (2, 3)][2, 4, 5, 6, 7, 8, 'A', (2, 3)]

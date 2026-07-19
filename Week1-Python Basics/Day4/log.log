@@ -1,0 +1,4 @@
+2026-07-03 11:39:52,264 - INFO- Information log 
+2026-07-03 11:39:52,264 - WARNING- Warning log
+2026-07-03 11:39:52,265 - ERROR- Error log
+2026-07-03 11:39:52,265 - CRITICAL- Critical log

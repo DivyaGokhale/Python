@@ -1,0 +1,90 @@
+2026-07-02 12:31:28,618 - DEBUG - Divya is the name argument
+2026-07-02 12:31:28,620 - DEBUG - 22 is the age argument
+2026-07-02 12:31:37,603 - ERROR - Age cannot be negative 
+Traceback (most recent call last):
+  File "C:\Users\DivyaGokhale\Documents\ML Roadmap\QSeries\qseries3-2.py", line 20, in <module>
+    log_demo('Shriya',-2)
+    ~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\DivyaGokhale\Documents\ML Roadmap\QSeries\qseries3-2.py", line 14, in log_demo
+    raise ValueError('Age cannot be negative ')
+ValueError: Age cannot be negative 
+
+2026-07-02 14:39:56,873 - ERROR - Age cannot be negative 
+Traceback (most recent call last):
+  File "C:\Users\DivyaGokhale\Documents\ML Roadmap\QSeries\qseries3-2.py", line 19, in <module>
+    log_demo('Divya',22)
+    ~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\DivyaGokhale\Documents\ML Roadmap\QSeries\qseries3-2.py", line 14, in log_demo
+    raise ValueError('Age cannot be negative ')
+ValueError: Age cannot be negative 
+
+ValueError: Age cannot be negative 
+2026-07-02 14:53:39,195 - INFO - Divya is the name argument
+2026-07-02 14:53:39,195 - INFO - 21 is the age argument
+2026-07-02 14:53:39,195 - ERROR - Age cannot be negative 
+Traceback (most recent call last):
+  File "C:\Users\DivyaGokhale\Documents\ML Roadmap\QSeries\qseries3-2.py", line 20, in <module>
+    log_demo('ABC',-2)
+    ~~~~~~~~^^^^^^^^^^
+  File "C:\Users\DivyaGokhale\Documents\ML Roadmap\QSeries\qseries3-2.py", line 12, in log_demo
+    raise ValueError('Age cannot be negative ')
+ValueError: Age cannot be negative 
+2026-07-02 14:54:02,583 - INFO - Divya is the name argument
+2026-07-02 14:54:02,583 - INFO - 21 is the age argument
+2026-07-02 14:54:02,583 - ERROR - Age cannot be negative 
+
+Traceback (most recent call last):
+  File "C:\Users\DivyaGokhale\Documents\ML Roadmap\QSeries\qseries3-2.py", line 20, in <module>
+    log_demo('ABC',-2)
+    ~~~~~~~~^^^^^^^^^^
+  File "C:\Users\DivyaGokhale\Documents\ML Roadmap\QSeries\qseries3-2.py", line 12, in log_demo
+    raise ValueError('Age cannot be negative ')
+ValueError: Age cannot be negative 
+
+2026-07-02 15:11:29,793 - ERROR - T12
+
+2026-07-03 11:28:19,389 - INFO - Divya is the name argument
+2026-07-03 11:28:19,390 - INFO - 21 is the age argument
+2026-07-03 11:28:19,390 - ERROR - Age cannot be negative 
+Traceback (most recent call last):
+  File "C:\Users\DivyaGokhale\Documents\ML Roadmap\QSeries\qseries3-2.py", line 33, in <module>
+    log_demo('ABC',-2)
+    ~~~~~~~~^^^^^^^^^^
+  File "C:\Users\DivyaGokhale\Documents\ML Roadmap\QSeries\qseries3-2.py", line 25, in log_demo
+    raise ValueError('Age cannot be negative ')
+ValueError: Age cannot be negative 
+2026-07-03 11:28:19,405 - ERROR - T12
+2026-07-03 11:36:16,646 - INFO - Divya is the name argument
+2026-07-03 11:36:16,646 - INFO - 21 is the age argument
+2026-07-03 11:36:16,646 - ERROR - Age cannot be negative 
+Traceback (most recent call last):
+  File "C:\Users\DivyaGokhale\Documents\ML Roadmap\QSeries\qseries3-2.py", line 38, in <module>
+    log_demo('ABC',-2)
+    ~~~~~~~~^^^^^^^^^^
+  File "C:\Users\DivyaGokhale\Documents\ML Roadmap\QSeries\qseries3-2.py", line 30, in log_demo
+    raise ValueError('Age cannot be negative ')
+ValueError: Age cannot be negative 
+2026-07-03 11:36:16,654 - ERROR - T12
+NoneType: None
+2026-07-05 11:59:46,300 - INFO - Divya is the name argument
+2026-07-05 11:59:46,305 - INFO - 21 is the age argument
+2026-07-05 11:59:46,305 - ERROR - Age cannot be negative 
+Traceback (most recent call last):
+  File "C:\Users\DivyaGokhale\Documents\Divya_Gokhale\QSeries\qseries3-2.py", line 43, in <module>
+    log_demo('ABC',-2)
+    ~~~~~~~~^^^^^^^^^^
+  File "C:\Users\DivyaGokhale\Documents\Divya_Gokhale\QSeries\qseries3-2.py", line 35, in log_demo
+    raise ValueError('Age cannot be negative ')
+ValueError: Age cannot be negative 
+2026-07-05 11:59:46,317 - ERROR - T12
+NoneType: None
+2026-07-05 12:00:00,294 - INFO - Divya is the name argument
+2026-07-05 12:00:00,295 - INFO - 21 is the age argument
+2026-07-05 12:00:00,295 - ERROR - Age cannot be negative 
+Traceback (most recent call last):
+  File "C:\Users\DivyaGokhale\Documents\Divya_Gokhale\QSeries\qseries3-2.py", line 43, in <module>
+    log_demo('ABC',-2)
+    ~~~~~~~~^^^^^^^^^^
+  File "C:\Users\DivyaGokhale\Documents\Divya_Gokhale\QSeries\qseries3-2.py", line 35, in log_demo
+    raise ValueError('Age cannot be negative ')
+ValueError: Age cannot be negative 
